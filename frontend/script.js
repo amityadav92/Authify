@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:5000/api/auth";
+const API_URL = "https://authify-s4ol.onrender.com/api/auth";
 
 // HTML elements
 const registerSection = document.getElementById("registerSection");
